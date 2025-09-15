@@ -5,7 +5,7 @@
 #include <climits>
 #include <boost/uuid/uuid.hpp>            // uuid 类型 
 #include <boost/uuid/uuid_generators.hpp> 
-#include <boost/uuid/uuid_io.hpp>         // to_string
+#include <boost/uuid/uuid_io.hpp>         
 
 std::string generate_unique_string() {
 	// 创建UUID对象
