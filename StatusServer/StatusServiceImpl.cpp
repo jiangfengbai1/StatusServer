@@ -3,7 +3,7 @@
 #include "const.h"
 #include "RedisMgr.h"
 #include <climits>
-#include <boost/uuid/uuid.hpp>            // uuid ¿‡–Õ 
+#include <boost/uuid/uuid.hpp>            
 #include <boost/uuid/uuid_generators.hpp> 
 #include <boost/uuid/uuid_io.hpp>         
 
