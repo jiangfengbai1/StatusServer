@@ -3,8 +3,8 @@
 #include "const.h"
 #include "RedisMgr.h"
 #include <climits>
-#include <boost/uuid/uuid.hpp>            // uuid 类型
-#include <boost/uuid/uuid_generators.hpp> // random_generator
+#include <boost/uuid/uuid.hpp>            // uuid 类型 
+#include <boost/uuid/uuid_generators.hpp> 
 #include <boost/uuid/uuid_io.hpp>         // to_string
 
 std::string generate_unique_string() {
